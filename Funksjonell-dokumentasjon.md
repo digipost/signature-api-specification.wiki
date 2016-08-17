@@ -1,0 +1,1 @@
+Funksjonell dokumentasjon for [Posten signering](https://signering.posten.no)
