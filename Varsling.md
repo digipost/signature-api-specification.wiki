@@ -1,5 +1,3 @@
-## Varsling
-
 Signeringstjenesten tilbyr varsel og oppdrag til signering på SMS og e-post. Reglene for utsending av varsler avhenger av signeringsfristen:
 
 | Signeringsfrist |     e-post     |       e-post      |        SMS        |
