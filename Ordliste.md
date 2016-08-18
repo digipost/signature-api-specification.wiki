@@ -1,0 +1,19 @@
+## Ordliste
+
+<a name="avsender"></a> **avsender** &mdash;
+avsenderen av et [signeringsoppdrag](#sign-jobb). Dette er parten mottakere ser som avsender av dokumenter som skal signeres.
+
+<a name="signatar"></a> **signatar** &mdash;
+en mottaker av et dokument som skal signeres. Et [signeringsoppdrag](#sign-jobb) kan adresseres til flere signatarer.
+
+<a name="sign-jobb"></a> **signeringsoppdrag (alt: signeringsjobb)** &mdash;
+en jobb inneholder et dokument som skal signeres, og kan adresseres til en eller flere mottakere som skal signere (se [signatar](#signatar)).
+
+<a name="sing-synkron"></a> **synkront signeringsoppdrag** &mdash;
+signeringsoppdrag som signeres mens [signatar](#signatar) allerede er pålogget i et eksternt system. Selve signeringen blir dermed en del av en eksisterende flyt i [avsenders](#avsenders) system ved at brukeren blir _videresendt_ til en egen tjeneste hos Posten signering. Man utfører signeringen, og blir til slutt redirectet tilbake til applikasjonen til avsender.
+
+<a name="sign-asynkron"></a> **asynkront signeringsoppdrag** &mdash;
+signeringsoppdrag som signeres i [signeringsportalen](#sign-portal).
+
+<a name="sign-portal"></a> **Signeringsportal** &mdash;
+nettstedet for mottakere av dokumenter til signering, altså [signatarer](#signatar). Har logger man seg inn og kan velge å enten signere eller avvise mottatte dokumenter.
