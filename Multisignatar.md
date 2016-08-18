@@ -10,6 +10,8 @@ De ulike handlingene som avslutter et signeringsoppdrag er:
 1. Avsender kansellerer oppdraget
 1. Oppdragets utløpstidspunkt blir passert
 
+**NB!** For offentlige virksomheter vil oppdraget avsluttes _før det blir aktivert for noen signatarer_ hvis minst én mottaker ikke eksisterer i eller er reservert fra elektronisk kommunikasjon i Kontakt- og reservasjonsregisteret.
+
 **Eksempel**
 
 Avsender oppretter et oppdrag med tre signatarer. __Signatar 1__ signerer, __signatar 2__ avviser. Dersom __signatar 3__ logger inn i signeringsportalen etter at __signatar 2__ har avvist, vil hun _ikke_ se singeringsoppdraget og vil ikke ha mulighet til å signere.
