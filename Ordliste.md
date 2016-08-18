@@ -1,5 +1,3 @@
-## Ordliste
-
 <a name="avsender"></a> **avsender** &mdash;
 avsenderen av et [signeringsoppdrag](#sign-jobb). Dette er parten mottakere ser som avsender av dokumenter som skal signeres.
 
