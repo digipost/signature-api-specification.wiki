@@ -17,3 +17,9 @@ signeringsoppdrag som signeres i [signeringsportalen](#sign-portal).
 
 <a name="sign-portal"></a> **Signeringsportal** &mdash;
 nettstedet for mottakere av dokumenter til signering, altså [signatarer](#signatar). Har logger man seg inn og kan velge å enten signere eller avvise mottatte dokumenter.
+
+<a name="pades"></a> <abbr title="PDF Advanced Electronic Signatures">**PAdES**</abbr> &mdash;
+PDF-fil som inneholder alle ferdige signaturer, samt originaldokumentet. En PAdES kan åpnes i en vanlig PDF-leser, og lesere som støtter det vil i tillegg vise at dokumentet er signert av de og de [signatarene](#signatar).
+
+<a name="xades"></a> <abbr title="XML Advanced Electronic Signatures">**XAdES**</abbr> &mdash;
+XML-representasjon av et dokument med digital signatur fra _en_ [signatar](#signatar).
