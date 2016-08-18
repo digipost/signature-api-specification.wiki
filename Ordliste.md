@@ -13,10 +13,10 @@ signeringsoppdrag som signeres mens [signatar](#signatar) allerede er pålogget 
 <a name="sign-asynkron"></a> **asynkront signeringsoppdrag** &mdash;
 signeringsoppdrag som signeres i [signeringsportalen](#sign-portal).
 
-<a name="sign-portal"></a> **Signeringsportal** &mdash;
+<a name="sign-portal"></a> **signeringsportal** &mdash;
 nettsted for mottakere av dokumenter til signering, altså [signatarer](#signatar). Har logger man seg inn og kan velge å enten signere eller avvise mottatte dokumenter.
 
-<a name="org-portal"></a> **Avsenderportal** &mdash;
+<a name="org-portal"></a> **avsenderportal** &mdash;
 nettsted for [avsendere](#avsender) hvor man kan sende ut dokumenter som skal signeres, samt administrere [signeringsoppdrag](#sign-jobb).
 
 <a name="pades"></a> <abbr title="PDF Advanced Electronic Signatures">**PAdES**</abbr> &mdash;
