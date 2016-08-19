@@ -10,8 +10,8 @@ Ved opprettelse av signeringsoppdrag må følgende obligatoriske felter oppgis:
 I tillegg kan følgende spesifiseres om ønskelig:
 
 - Melding til mottaker(e)
-- Aktiveringstidspunkt
-- Utløpstidspunkt
+- Aktiveringstidspunkt (gjelder bare _asynkrone signeringsoppdrag_)
+- Levetid (gjelder bare _asynkrone signeringsoppdrag_)
 - Rekkefølge (gjelder bare _asynkrone signeringsoppdrag_, se [[kjedet signatur|Multisignatar#kjedet-signatur]])
 - Mobilnummer (gjelder bare _asynkrone signeringsoppdrag_, se [[varsling|Varsling]])
 
