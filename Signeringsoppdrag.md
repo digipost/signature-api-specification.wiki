@@ -2,18 +2,18 @@
 
 Ved opprettelse av signeringsoppdrag må følgende obligatoriske felter oppgis:
 
-1. Dokumentet som skal signeres
-1. Tittel
-1. Mottaker(e)
-1. E-postadresse (gjelder bare _asynkrone signeringsoppdrag_, se [[varsling|Varsling]])
+- Dokumentet som skal signeres
+- Tittel
+- Mottaker(e)
+- E-postadresse (gjelder bare _asynkrone signeringsoppdrag_, se [[varsling|Varsling]])
 
 I tillegg kan følgende spesifiseres om ønskelig:
 
-1. Melding til mottaker(e)
-1. Aktiveringstidspunkt
-1. Utløpstidspunkt
-1. Rekkefølge (gjelder bare _asynkrone signeringsoppdrag_, se [[kjedet signatur|Multisignatar#kjedet-signatur]])
-1. Mobilnummer (gjelder bare _asynkrone signeringsoppdrag_, se [[varsling|Varsling]])
+- Melding til mottaker(e)
+- Aktiveringstidspunkt
+- Utløpstidspunkt
+- Rekkefølge (gjelder bare _asynkrone signeringsoppdrag_, se [[kjedet signatur|Multisignatar#kjedet-signatur]])
+- Mobilnummer (gjelder bare _asynkrone signeringsoppdrag_, se [[varsling|Varsling]])
 
 ### Begrensninger
 
