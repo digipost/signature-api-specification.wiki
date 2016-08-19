@@ -8,10 +8,10 @@ Ved opprettelse av signeringsoppdrag kan følgende felter oppgis:
 | Tittel                  | __Obligatorisk__ | __Obligatorisk__  |   |
 | Melding til mottaker(e) | Valgfritt        | Valgfritt         |   |
 | Mottaker(e)             | __Obligatorisk__ | __Obligatorisk__  |   |
-| E-postadresse           | _Ikke relevant_  | __Obligatorisk__  | se [[varsling|Varsling]] |
-| Mobil-nummer            | _Ikke relevant_  | Valgfritt         | se [[varsling|Varsling]] |
 | Aktiveringstidspunkt    | _Ikke relevant_  | Valgfritt         |   |
 | Levetid                 | _Ikke relevant_  | Valgfritt         |   |
+| E-postadresse           | _Ikke relevant_  | __Obligatorisk__  | se [[varsling|Varsling]] |
+| Mobilnummer             | _Ikke relevant_  | Valgfritt         | se [[varsling|Varsling]] |
 | Rekkefølge              | _Ikke relevant_  | Valgfritt         | se [[kjedet signatur|Multisignatar#kjedet-signatur]] |
 
 ### Begrensninger
