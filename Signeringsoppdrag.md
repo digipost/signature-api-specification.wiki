@@ -1,3 +1,29 @@
+## Synkront signeringsoppdrag
+
+Et synkront oppdrag signeres når signatar allerede er pålogget i avsenders system. Disse oppdragene passer for avsendere som ønsker at sluttbrukerne skal oppleve signeringsprosessen som en integrert del av deres nettsted.
+
+Flyten ser typisk slik ut:
+
+1. Sluttbruker fyller ut et skjema e.l. i avsenders tjeneste
+1. Avsender oppretter et oppdrag i signeringstjenesten maskinelt
+1. Sluttbruker blir sendt til signeringstjenesten og gjennomfører signeringssermonien
+1. Sluttbruker blir sendt tilbake til avsenders tjeneste
+1. Avsender laster ned [[signatur|Signerte-dokumenter]] og tilbyr en kopi av PAdES til sluttbruker
+
+## Asynkrone signeringsoppdrag
+
+Et asynkront oppdrag signeres i Postens signeringsportal.
+
+Flyten ser typisk slik ut:
+
+1. Avsender oppretter et oppdrag maskinelt eller i avsenderportalen
+1. Signeringstjenesten varsler signatar på e-post (og ev. SMS om spesifiert ved [opprettelse](#opprette-signeringsoppdrag)
+1. Sluttbruker logger inn på signeringsportalen og gjennomfører signeringssermonien
+1. Sluttbruker laster ned [[signert kopi|Signerte-dokumenter]] av dokumentet
+1. Sluttbruker logger ut av signeringsportalen
+1. Avsender laster ned [[signatur|Signerte-dokumenter]]
+
+
 ## Opprette signeringsoppdrag
 
 Ved opprettelse av signeringsoppdrag kan følgende felter oppgis:
