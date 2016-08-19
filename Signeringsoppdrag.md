@@ -1,4 +1,4 @@
-## Synkront signeringsoppdrag
+## Synkrone signeringsoppdrag
 
 Et synkront oppdrag signeres når signatar allerede er pålogget i avsenders system. Disse oppdragene passer for avsendere som ønsker at sluttbrukerne skal oppleve signeringsprosessen som en integrert del av deres nettsted.
 
