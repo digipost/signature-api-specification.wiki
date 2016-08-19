@@ -5,9 +5,9 @@ Ved opprettelse av signeringsoppdrag kan følgende felter oppgis:
 |                         | synkrone oppdrag | asynkrone oppdrag |   |
 |-------------------------|:----------------:|:-----------------:|---|
 | Dokument                | __Obligatorisk__ | __Obligatorisk__  |   |
+| Mottaker(e)             | __Obligatorisk__ | __Obligatorisk__  |   |
 | Tittel                  | __Obligatorisk__ | __Obligatorisk__  |   |
 | Melding til mottaker(e) | Valgfritt        | Valgfritt         |   |
-| Mottaker(e)             | __Obligatorisk__ | __Obligatorisk__  |   |
 | Aktiveringstidspunkt    | _Ikke relevant_  | Valgfritt         |   |
 | Levetid                 | _Ikke relevant_  | Valgfritt         |   |
 | E-postadresse           | _Ikke relevant_  | __Obligatorisk__  | se [[varsling|Varsling]] |
