@@ -8,6 +8,8 @@ Signeringstjenesten tilbyr varsel og oppdrag til signering på SMS og e-post. Re
 | 6-9 dager       | Ved aktivering | 3 dager før frist | 2 dager før frist |
 | 10 dager +      | Ved aktivering | 5 dager før frist | 2 dager før frist |
 
+<!-- Tabellen er generert vha. http://www.tablesgenerator.com/markdown_tables -->
+
 Dersom det ikke finnes en e-postadresse for en signatar vil det sendes SMS istedet for e-post ved aktivering.
 
 SMS sendes ikke mellom 22 og 08, med mindre oppdraget opprettes på natten og fristen er så kort at det er nødvendig med umiddelbar utsending.
