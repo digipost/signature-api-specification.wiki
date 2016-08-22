@@ -1,3 +1,5 @@
+Et signeringsoppdrag (ev. signeringsjobb) er en jobb som inneholder et dokument som skal signeres, og kan adresseres til en eller flere mottakere som skal signere (signatarer). Tjenesten tilbyr to ulike typer signeringsoppdrag hvor _måten de signeres på_ er den vesentlige forskjellen.
+
 ## Synkrone signeringsoppdrag
 
 Et synkront oppdrag signeres når signatar allerede er pålogget i avsenders system. Disse oppdragene passer for avsendere som ønsker at sluttbrukerne skal oppleve signeringsprosessen som en integrert del av deres nettsted.
