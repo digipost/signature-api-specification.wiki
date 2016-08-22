@@ -1,3 +1,5 @@
+Et multisignataroppdrag er et signeringsoppdrag (synkront eller asynkront) som er adressert til minst 2 signatarer. Selv om det for signatarene oppleves likt om det er én eller flere mottakere, er det noen forskjeller for avsenderen.
+
 ## Terminerende handlinger
 
 Hvis det gjøres en _terminerende handling_ på et signeringsoppdrag vil oppdraget avsluttes og ev. signatarer som fortsatt ikke har signert vil miste muligheten til dette. Avsenderen blir varslet om at signeringsoppdraget er avsluttet med en status som beskriver hvilken terminerende handling som ble gjort. 
