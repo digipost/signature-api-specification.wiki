@@ -50,6 +50,10 @@ Tjenesten tillater maksimalt 10 signatarer pr. oppdrag.
 
 Tjenesten støtter dokumenter av ren tekst (`.txt`) og PDF. Filen kan maksimalt være 3 MB (`3 145 728 bytes`) stor.
 
+I [[PAdESen|Signerte-dokumenter]] vil dokumentet alltid presenteres i A4- og portrett-format. For best resultat anbefales det at det innsendte dokumentet også har dette formatet.
+
+Passordbeskyttede dokumenter (begrenset lese- og/eller skrive-tilgang) er ikke støttet av tjenesten.
+
 __Aktiveringstidspunkt__
 
 Angir tidspunkt for når signeringsoppdraget skal tilgjengeliggjøres for signataren(e). Dersom aktiveringstidspunktet er i fortiden, blir oppdraget tilgjengelig øyeblikkelig etter opprettelse.
