@@ -1,1 +1,3 @@
-Funksjonell dokumentasjon for [Posten signering](https://signering.posten.no)
+Funksjonell dokumentasjon for [Posten signering](https://signering.posten.no).
+
+Bruk lenkene i høyremenyen for å komme i gang.
